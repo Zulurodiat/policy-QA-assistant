@@ -1,0 +1,16 @@
+id,expect,sources,facts
+1,answer,01_annual_leave_policy#3,20
+2,answer,01_annual_leave_policy#5,5|31 March
+3,answer,02_sick_leave_policy#3,2
+4,answer,03_remote_and_hybrid_work_policy#1,tuesday|thursday
+5,answer,04_business_travel_policy#2,21
+6,answer,05_expense_reimbursement_policy#2,30
+7,answer,06_it_equipment_and_security_policy#2,24
+8,answer,07_learning_and_development_policy#1,400000
+9,answer,08_parental_leave_policy#2,10
+10,answer,09_code_of_conduct_gifts_policy#2,compliance
+11,answer,04_business_travel_policy#4;05_expense_reimbursement_policy#3,finance
+12,answer,07_learning_and_development_policy#4;01_annual_leave_policy#6,150000|daily rate
+13,refuse,,
+14,refuse,,
+15,refuse,,
